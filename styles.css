@@ -1,0 +1,42 @@
+
+h1 {
+    color: green;
+    text-align: center;
+    font: 50px Arial; 
+}
+h2 {
+    color: blue;
+    text-align: center;
+    width: 300px;
+    font: italic 40px "Comic Sans MS";
+} 
+h3 {
+    color: red;
+}
+tr {
+	color: #ff0000;
+}
+td {
+    color: rgb(2, 9, 6);
+	width: 500px;
+	height: 300px;
+    text-align: center;
+    font-weight: bold;
+}
+p {
+	width: 300px;
+    text-align: justify;
+    font-size: 30px;
+    line-height: 1.5;
+    color: orange;
+    font: 30px/1.5;
+    text-indent: 50px;
+	text-decoration: line-through;
+}
+th {
+    text-align: left;
+    font-weight: normal;
+}
+a {
+    text-decoration: none;
+}
